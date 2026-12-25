@@ -256,9 +256,9 @@
 <div align="center">
 <!-- BLOG-CARDS:START -->
 <table><tr>
+<td width="33%" valign="top"><a href="https://blog.inovuslabs.org/another-christmas-another-version-of-life/"><img src="https://blog-assets.inovuslabs.org/2026/12/vu9xtyx3j1.png" width="100%" alt=""></a><br><br><b><a href="https://blog.inovuslabs.org/another-christmas-another-version-of-life/">ANOTHER CHRISTMAS, ANOTHER VERSION OF LIFE.</a></b><br><sub><samp>DEC 25, 2026</samp></sub></td>
 <td width="33%" valign="top"><a href="https://blog.inovuslabs.org/why-you-should-let-your-mind-wander/"><img src="https://blog-assets.inovuslabs.org/2026/11/d3wrap5y7s.jpeg" width="100%" alt=""></a><br><br><b><a href="https://blog.inovuslabs.org/why-you-should-let-your-mind-wander/">WHY YOU SHOULD LET YOUR MIND WANDER</a></b><br><sub><samp>NOV 07, 2026</samp></sub></td>
 <td width="33%" valign="top"><a href="https://blog.inovuslabs.org/i-locked-myself-out-of-postgresql-trying-to-make-it-secure-building-a-secure-postgresql-server-with-docker-cloudflare-r2-part-1/"><img src="https://blog-assets.inovuslabs.org/2026/09/pb1jhvru0l.png" width="100%" alt=""></a><br><br><b><a href="https://blog.inovuslabs.org/i-locked-myself-out-of-postgresql-trying-to-make-it-secure-building-a-secure-postgresql-server-with-docker-cloudflare-r2-part-1/">I LOCKED MYSELF OUT OF POSTGRESQL TRYING TO MAKE IT SECURE BUILDING A SECURE POSTGRESQL SERVER WITH DOCKER &AMP; CLOUDFLARE R2 — PART 1</a></b><br><sub><samp>SEP 06, 2026</samp></sub></td>
-<td width="33%" valign="top"><a href="https://blog.inovuslabs.org/testing-the-best-ai-model-for-ui-in-opencode-and-somehow-ending-up-exploring-astro/"><img src="https://blog-assets.inovuslabs.org/2026/09/3uvtbumj9o.png" width="100%" alt=""></a><br><br><b><a href="https://blog.inovuslabs.org/testing-the-best-ai-model-for-ui-in-opencode-and-somehow-ending-up-exploring-astro/">TESTING THE BEST AI MODEL FOR UI IN OPENCODE - AND SOMEHOW ENDING UP EXPLORING ASTRO</a></b><br><sub><samp>SEP 06, 2026</samp></sub></td>
 </tr></table>
 <!-- BLOG-CARDS:END -->
 </div>
